@@ -1,0 +1,9 @@
+target/
+data/
+.git/
+.idea/
+.claude/
+openspec/
+.mvn/wrapper/maven-wrapper.jar
+*.iml
+.DS_Store

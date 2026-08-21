@@ -39,3 +39,7 @@ data/
 ### Local planning tooling (not part of the shipped project) ###
 openspec/
 .claude/
+
+### Internal engineering notes (kept local, not part of the shipped deliverable) ###
+NOTES.md
+INTERVIEW_PREP.md
